@@ -1,33 +1,29 @@
-Welcome to My GitHub Repository!
+# Welcome to My GitHub Repository
 
-About Me
+## About Me
 
-Hello there! 👋 I'm Klea Muka, a passionate programmer with a keen interest in web applications and software engineering. I believe in the power of programming as a tool for creating efficient solutions that 
-can make a positive impact on the world. 
+Hello! I'm **Klea Muka** (`@kleamuka2`), a developer and researcher bridging **data analytics, quantitative storytelling, audio engineering, and UI/UX**. With a 4-year foundation in full-stack web applications, my current work centers on mastering audio—building a real-time granular synthesis plugin in **C++ and JUCE**—while expanding my analytical toolkit through the **Google Data Analytics** track (**SQL**, spreadsheets, **R**, and data visualization) and media/research work focused on turning complex datasets into clear decisions.
 
-Full-Stack
+I'm focused on applying these technical and analytical skills to real-world business and research questions—connecting data cleaning, statistical reasoning, QA rigor, and executive-ready communication.
 
-With a strong foundation in Java for backend development and expertise in CSS, HTML, JavaScript, Node.js, and TypeScript for frontend development.
-I also enjoy crafting user-friendly interfaces and seamless user experiences with an experience of 4 years in this field.
+## Background & Core Focus
 
-My Focus
+* **Data Analytics, SQL & Research (Active Expansion):** Developing end-to-end analytical workflows through the Google Data Analytics curriculum—covering data cleaning, relational queries and aggregations in SQL, spreadsheet modeling, and chart-driven storytelling—with a focus on consumer trends, segmentation, and clear decision support.
+* **Audio Engineering & DSP (Master's Track & Active Build):** Currently developing a real-time granular audio processor built in **C++ / JUCE**, involving circular buffer architecture, window energy normalization, host/transport sync logic, and controlled A/B validation.
+* **Full-Stack & UI/UX Foundations (4 Years):** Experience designing and building web interfaces and backend services using **Java, HTML, CSS, JavaScript, TypeScript, and Node.js**, with a strong focus on information hierarchy, clarity, and intuitive user flows.
+* **Quality Assurance & Communication:** Hands-on habit of isolating variables, validating edge cases, and translating technical findings into plain-language takeaways for non-technical stakeholders.
 
-My primary focus lies in developing web applications that  meet the technical requirements and excel in UI/UX design. I'm passionate about creating intuitive interfaces that enhance user satisfaction and drive engagement. 
-Additionally, I strive to leverage my skills in backend development to ensure robust and efficient systems that support the front end seamlessly.
+## Current Work & Demos
 
-What You'll Find Here
+Because much of my current development happens in active local builds and structured coursework rather than finished public releases, this profile serves as an overview of what I'm building and researching right now—all of which I am glad to walk through or demo directly:
 
-In this repository, you'll find a collection of projects that showcase my expertise in web development, ranging from back-end Java applications to front-end web interfaces. 
-Whether you're interested in exploring my code, collaborating on projects, or simply learning from my work, you're in the right place!
+* **GranularFX (In Development — C++ / JUCE):** Real-time granular synthesis and audio effect engine featuring multi-window energy calibration, DAW tempo sync with standalone fallback clocking, and custom UI/UX layout exploration.
+* **Google Data Analytics & SQL Practice (In Progress):** Hands-on coursework and exercises in data cleaning, SQL querying, spreadsheet analysis, and visual reporting aimed at turning raw data into structured insights.
+* **Web & UI/UX Engineering:** Prior full-stack applications and interface work built with Java, TypeScript, and Node.js.
 
-Get in Touch
+## Get in Touch
 
-I'm always open to collaboration, feedback, or just a friendly chat! Feel free to reach out to me through GitHub or connect with me on LinkedIn (www.linkedin.com/in/klea-muka-a5325b1b2) to discuss potential 
-opportunities or share your thoughts on my projects. Let's work together to create and better the world through efficient tools and innovative solutions.
+Always glad to connect on data analytics, research storytelling, audio tooling, or collaborative opportunities:
 
-Thank you for stopping by, and I hope you find something interesting in my repository!
-
-Best regards,
-Klea Muka - @kleamuka2
-
---->
+* **LinkedIn:** [linkedin.com/in/klea-muka-a5325b1b2](https://www.linkedin.com/in/klea-muka-a5325b1b2)
+* **GitHub:** `@kleamuka2`
